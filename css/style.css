@@ -1,0 +1,149 @@
+/* Osteria Caserma Guelfa — "La dogana del mare" · ElevateStudios
+   Palette dal porto, dalla pietra del 1500, dal rame del tegame. */
+
+:root {
+  --sale:      #F1ECE2;
+  --sale-2:    #E4DBC9;
+  --petrolio:  #123A40;
+  --rame:      #B06A3B;
+  --tufo:      #C9B79B;
+  --notte:     #0A1F22;
+  --ceralacca: #9B2E22;
+
+  --ink-70: rgba(18, 58, 64, 0.72);
+  --ink-45: rgba(18, 58, 64, 0.45);
+
+  --display: "Ranade", Georgia, serif;
+  --body:    "Supreme", system-ui, sans-serif;
+
+  --pad: clamp(1.25rem, 5vw, 6rem);
+  --maxw: 1240px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--body);
+  background: var(--sale);
+  color: var(--petrolio);
+  line-height: 1.65;
+  font-size: clamp(1rem, 0.9rem + 0.45vw, 1.16rem);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img, iframe { display: block; max-width: 100%; }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.06; letter-spacing: -0.015em; }
+h2 { font-size: clamp(2rem, 1.4rem + 3.2vw, 4.1rem); }
+h3 { font-size: clamp(1.2rem, 1rem + 0.9vw, 1.6rem); font-weight: 400; }
+em { font-style: italic; }
+strong { font-weight: 500; }
+
+.kicker {
+  font-family: var(--body); font-size: 0.74rem; letter-spacing: 0.3em;
+  text-transform: uppercase; color: var(--rame); margin-bottom: 1.3rem;
+}
+.kicker--center { text-align: center; }
+.kicker--light { color: #D79C6C; }
+
+/* NAV */
+.nav {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.2rem var(--pad); mix-blend-mode: difference; color: #fff;
+}
+.nav__brand { font-family: var(--display); font-size: 1.4rem; font-weight: 500; color: inherit; text-decoration: none; letter-spacing: 0.01em; }
+.nav__links { display: flex; gap: clamp(1rem, 2.4vw, 2.2rem); align-items: center; }
+.nav__links a { position: relative; color: inherit; text-decoration: none; font-size: 0.92rem; padding-bottom: 2px; }
+.nav__links a::after { content: ""; position: absolute; left: 0; bottom: 0; height: 1px; width: 100%; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 0.4s cubic-bezier(0.16,1,0.3,1); }
+.nav__links a:hover::after { transform: scaleX(1); transform-origin: left; }
+.nav__cta::after { transform: scaleX(1); transform-origin: left; opacity: 0.6; }
+@media (max-width: 640px) { .nav__links a:not(.nav__cta) { display: none; } }
+
+/* HERO */
+.hero { position: relative; min-height: 100svh; overflow: hidden; display: flex; align-items: center; padding: 6rem var(--pad) 3rem; }
+.hero__bg { position: absolute; inset: -8% 0 0 0; z-index: 0; background-size: cover; background-position: center 58%; will-change: transform; }
+.hero__scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(8,22,25,0.78) 0%, rgba(8,22,25,0.30) 55%, rgba(8,22,25,0.10) 100%), linear-gradient(0deg, rgba(8,22,25,0.6) 0%, rgba(8,22,25,0) 40%); }
+.hero__copy { position: relative; z-index: 3; max-width: 30ch; color: #F4EFE4; }
+.hero__eyebrow { font-size: 0.76rem; letter-spacing: 0.26em; text-transform: uppercase; color: #E1B183; margin-bottom: 1.2rem; }
+.hero__title { font-size: clamp(3rem, 1.8rem + 8vw, 8rem); font-weight: 500; letter-spacing: -0.02em; color: #F7F2E7; margin-bottom: 1.1rem; }
+.hero__title .line { display: block; overflow: hidden; }
+.hero__sub { font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.35rem); color: #E9E0D0; max-width: 32ch; }
+.hero__scroll { display: inline-block; margin-top: 1.6rem; color: #F4EFE4; text-decoration: none; font-size: 0.9rem; letter-spacing: 0.06em; border-bottom: 1px solid rgba(244,239,228,0.5); padding-bottom: 3px; }
+
+/* IL SIGILLO */
+.seal { width: 120px; height: 120px; margin: 2rem 0 0.5rem; overflow: visible; }
+.seal__ring { fill: none; stroke: var(--ceralacca); stroke-width: 2.4; }
+.seal__ring--in { stroke-width: 1.2; opacity: 0.8; }
+.seal__txt, .seal__yr { fill: #F0C9A0; font-family: var(--display); text-anchor: middle; letter-spacing: 0.08em; }
+.seal__txt { font-size: 15px; }
+.seal__yr { font-size: 20px; font-weight: 700; }
+.seal--foot { position: relative; z-index: 3; margin: 0 auto 1.4rem; }
+.seal--foot .seal__ring { stroke: var(--rame); }
+.seal--foot .seal__txt, .seal--foot .seal__yr { fill: var(--tufo); }
+
+/* LA DOGANA */
+.dogana { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding: clamp(4.5rem, 12vh, 9rem) var(--pad); max-width: var(--maxw); margin: 0 auto; }
+.dogana__text { max-width: 46ch; }
+.dogana__text h2 { margin: 0.4rem 0 1.3rem; }
+.dogana__text p { color: var(--ink-70); margin-bottom: 1rem; }
+.dogana__note { position: relative; font-family: var(--display); font-style: italic; color: var(--rame); font-size: 1.15rem; }
+.dogana__note::before { content: "\201C"; font-size: 2.6rem; opacity: 0.5; margin-right: 0.28rem; line-height: 0; vertical-align: -0.34em; }
+.dogana__media { min-height: 460px; background-size: cover; background-position: center; border-radius: 2px; box-shadow: 0 30px 60px -30px rgba(10,31,34,0.55); }
+@media (max-width: 820px) { .dogana { grid-template-columns: 1fr; } .dogana__media { min-height: 320px; } }
+
+/* IL BRODETTO — notte */
+.section--dark { background: var(--notte); color: #ECE4D6; padding: clamp(4.5rem, 12vh, 9rem) var(--pad); }
+.brodetto__grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; max-width: var(--maxw); margin: 0 auto; }
+.brodetto__media { min-height: 440px; background-size: cover; background-position: center; border-radius: 2px; box-shadow: 0 34px 70px -32px rgba(0,0,0,0.7); }
+.brodetto__text { max-width: 46ch; }
+.brodetto__text h2 { color: #F5EFE2; margin: 0.4rem 0 1.2rem; }
+.brodetto__text p { color: rgba(236,228,214,0.82); }
+.brodetto__quote { margin-top: 1.6rem; font-family: var(--display); font-style: italic; font-size: clamp(1.3rem, 1.1rem + 1.2vw, 2rem); color: #E7B486; line-height: 1.3; }
+@media (max-width: 820px) { .brodetto__grid { grid-template-columns: 1fr; } .brodetto__media { min-height: 300px; order: -1; } }
+
+/* IL PESCATO */
+.pescato { padding: clamp(4rem, 10vh, 8rem) var(--pad); max-width: var(--maxw); margin: 0 auto; }
+.pescato__grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(1rem, 2.4vw, 1.8rem); margin-top: 2.4rem; }
+.catch { position: relative; overflow: hidden; border-radius: 2px; background: var(--notte); }
+.catch__img { aspect-ratio: 3 / 2; background-size: cover; background-position: center; transition: transform 1.4s cubic-bezier(0.16,1,0.3,1); }
+.catch--wide .catch__img { aspect-ratio: 16 / 10; }
+.catch:hover .catch__img { transform: scale(1.04); }
+.catch figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.5rem 1.4rem 1.2rem; color: #F4EFE4; background: linear-gradient(0deg, rgba(8,22,25,0.85) 0%, rgba(8,22,25,0) 100%); }
+.catch figcaption h3 { color: #F7F2E7; margin-bottom: 0.25rem; }
+.catch figcaption p { font-size: 0.94rem; color: rgba(244,239,228,0.82); }
+@media (max-width: 720px) { .pescato__grid { grid-template-columns: 1fr; } }
+
+/* VISITA */
+.visita { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding: clamp(4rem, 10vh, 8rem) var(--pad); max-width: var(--maxw); margin: 0 auto; }
+.visita__text { max-width: 46ch; }
+.visita__text h2 { margin: 0.4rem 0 1.2rem; }
+.visita__text p { color: var(--ink-70); }
+.visita__facts { list-style: none; margin: 1.8rem 0; border-top: 1px solid var(--sale-2); }
+.visita__facts li { display: flex; gap: 1rem; align-items: baseline; padding: 0.85rem 0; border-bottom: 1px solid var(--sale-2); color: var(--ink-70); }
+.visita__facts li span { font-family: var(--display); color: var(--petrolio); font-size: 1.02rem; min-width: 8.5rem; }
+.visita__actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.6rem; }
+.visita__map { min-height: 380px; border-radius: 2px; overflow: hidden; box-shadow: 0 30px 60px -34px rgba(10,31,34,0.5); }
+.visita__map iframe { width: 100%; height: 100%; min-height: 380px; border: 0; filter: saturate(0.9); }
+@media (max-width: 820px) { .visita { grid-template-columns: 1fr; } }
+
+/* CTA */
+.chiusa { position: relative; text-align: center; background: var(--petrolio); color: #F4EFE4; padding: clamp(4.5rem, 12vh, 9rem) var(--pad) 3rem; }
+.chiusa h2 { position: relative; z-index: 3; color: #F7F2E7; max-width: 22ch; margin: 0 auto 1rem; }
+.chiusa > p { position: relative; z-index: 3; color: rgba(244,239,228,0.82); }
+
+/* BOTTONI */
+.btn { display: inline-block; text-decoration: none; font-family: var(--body); font-size: 0.94rem; letter-spacing: 0.02em; padding: 0.85rem 1.5rem; border-radius: 2px; background: var(--petrolio); color: #F4EFE4; border: 1px solid var(--petrolio); transition: background 0.3s, color 0.3s, transform 0.3s; }
+.btn:hover { transform: translateY(-2px); background: var(--rame); border-color: var(--rame); }
+.btn--ghost { background: transparent; color: var(--petrolio); }
+.btn--ghost:hover { background: var(--petrolio); color: #F4EFE4; }
+
+/* FOOTER */
+.foot { position: relative; z-index: 3; margin-top: clamp(3rem, 8vh, 5rem); display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; justify-content: space-between; font-size: 0.82rem; color: rgba(244,239,228,0.6); letter-spacing: 0.03em; }
+.foot__by { color: rgba(244,239,228,0.42); }
+
+/* MOTION */
+[data-reveal] { will-change: transform, opacity; }
+.seal__ring { will-change: stroke-dashoffset; }
+@media (prefers-reduced-motion: reduce) { [data-reveal], .hero__bg, .seal__ring { will-change: auto; } }

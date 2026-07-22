@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osteria Caserma Guelfa — la dogana del mare · San Benedetto del Tronto</title>
+  <meta name="description" content="Osteria Caserma Guelfa: dentro una dogana pontificia del 1500 sul porto di San Benedetto del Tronto. Il brodetto alla sambenedettese dello chef Federico Palestini, cucina marinara di tradizione." />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=ranade@400,500,700&f[]=supreme@400,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav" data-nav>
+    <a class="nav__brand" href="#top">Caserma&nbsp;Guelfa</a>
+    <nav class="nav__links">
+      <a href="#dogana" data-link>La dogana</a>
+      <a href="#brodetto" data-link>Il brodetto</a>
+      <a href="#pescato" data-link>Il pescato</a>
+      <a class="nav__cta" href="#visita" data-link>Prenota</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__bg" data-depth="0.14" style="background-image:url(assets/hero-dogana.jpg)"></div>
+    <div class="hero__scrim"></div>
+    <div class="hero__copy">
+      <p class="hero__eyebrow">San Benedetto del Tronto · sul porto · dal 1500</p>
+      <h1 class="hero__title"><span class="line">Caserma&nbsp;Guelfa</span></h1>
+      <p class="hero__sub">La dogana del mare. Dove il brodetto si custodisce come merce di valore.</p>
+      <!-- il SIGILLO — la firma -->
+      <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="seal__ring" cx="60" cy="60" r="52" data-seal-ring />
+        <circle class="seal__ring seal__ring--in" cx="60" cy="60" r="40" data-seal-ring />
+        <text class="seal__txt" x="60" y="56">A.D.</text>
+        <text class="seal__yr" x="60" y="78">1500</text>
+      </svg>
+      <a class="hero__scroll" href="#dogana" data-link>Entra in dogana ↓</a>
+    </div>
+  </section>
+
+  <!-- LA DOGANA -->
+  <section class="dogana" id="dogana">
+    <div class="dogana__text">
+      <p class="kicker" data-reveal>La dogana</p>
+      <h2 data-reveal>Un edificio<br />del Cinquecento</h2>
+      <p data-reveal>
+        Le mura di Caserma Guelfa erano una <strong>dogana pontificia</strong>,
+        ai tempi di Papa Sisto V e della disfida tra Guelfi e Ghibellini.
+        Restaurate conservando la loro storia, oggi custodiscono un'osteria di
+        mare.
+      </p>
+      <p class="dogana__note" data-reveal>
+        «Il pesce di oggi con una sapienza secolare.» — Corriere Adriatico
+      </p>
+    </div>
+    <div class="dogana__media" data-reveal style="background-image:url(assets/sala.jpg)"></div>
+  </section>
+
+  <!-- IL BRODETTO — sezione notte -->
+  <section class="section--dark" id="brodetto">
+    <div class="brodetto__grid">
+      <div class="brodetto__media" data-reveal style="background-image:url(assets/brodetto.jpg)"></div>
+      <div class="brodetto__text">
+        <p class="kicker kicker--light" data-reveal>Il brodetto</p>
+        <h2 data-reveal>La missione<br />di una vita</h2>
+        <p data-reveal>
+          Lo chef <strong>Federico Palestini</strong> ha dedicato la carriera al
+          <em>brodetto alla sambenedettese</em>: la zuppa dei pescatori, senza
+          pomodoro, con aceto e peperone verde. Si ordina su prenotazione — come
+          un rito.
+        </p>
+        <blockquote class="brodetto__quote" data-reveal>«Il brodetto migliore della città.»</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- IL PESCATO -->
+  <section class="pescato" id="pescato">
+    <p class="kicker kicker--center" data-reveal>Il pescato</p>
+    <div class="pescato__grid">
+      <figure class="catch catch--wide" data-reveal>
+        <div class="catch__img" style="background-image:url(assets/pesce.jpg)"></div>
+        <figcaption><h3>Il pescato del giorno</h3><p>Pesce fresco dell'Adriatico, scelto al porto ogni mattina.</p></figcaption>
+      </figure>
+      <figure class="catch" data-reveal>
+        <div class="catch__img" style="background-image:url(assets/sala.jpg)"></div>
+        <figcaption><h3>La sala storica</h3><p>Pietra e tufo del 1500, calde di candele.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VISITA -->
+  <section class="visita" id="visita">
+    <div class="visita__text">
+      <p class="kicker" data-reveal>Visita</p>
+      <h2 data-reveal>Via Caserma Guelfa<br />San Benedetto del Tronto</h2>
+      <p data-reveal>A pochi passi dal porto. Aperto tutti i giorni,
+        pranzo e cena. Il brodetto su prenotazione.</p>
+      <ul class="visita__facts" data-reveal>
+        <li><span>Dal 1500</span> ex dogana pontificia</li>
+        <li><span>8,9/10</span> TheFork</li>
+        <li><span>Gambero Rosso</span> · Accademia della Cucina</li>
+      </ul>
+      <div class="visita__actions" data-reveal>
+        <a class="btn" href="mailto:info@osteriacasermaguelfa.it">Prenota un tavolo</a>
+        <a class="btn btn--ghost" href="tel:+390735753900">0735 753900</a>
+      </div>
+    </div>
+    <div class="visita__map" data-reveal>
+      <iframe title="Mappa Osteria Caserma Guelfa"
+        src="https://maps.google.com/maps?q=Osteria%20Caserma%20Guelfa%2C%20San%20Benedetto%20del%20Tronto&amp;z=15&amp;output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="chiusa" id="chiusa">
+    <svg class="seal seal--foot" viewBox="0 0 120 120" aria-hidden="true">
+      <circle class="seal__ring" cx="60" cy="60" r="52" data-seal-ring />
+      <circle class="seal__ring seal__ring--in" cx="60" cy="60" r="40" data-seal-ring />
+      <text class="seal__txt" x="60" y="56">A.D.</text>
+      <text class="seal__yr" x="60" y="78">1500</text>
+    </svg>
+    <h2 data-reveal>Sigillato dal 1500.<br />Servito stasera.</h2>
+    <p data-reveal>Osteria Caserma Guelfa · San Benedetto del Tronto (AP)</p>
+    <footer class="foot">
+      <span>Osteria Caserma Guelfa · sul porto · San Benedetto del Tronto</span>
+      <span class="foot__by">demo · ElevateStudios</span>
+    </footer>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
